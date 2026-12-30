@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "prerequisite": "Ce parcours d’auto-pratique Reiki accompagne les personnes déjà initiées. Il complète l’enseignement reçu et ne réalise aucune initiation. Les pauses, la respiration naturelle et le carnet de réflexion du défi de 14 jours restent accessibles sans initiation. Le Reiki est une pratique complémentaire de bien-être ; il ne remplace aucun suivi médical ou psychologique.",
+  "challenge": [
+    {
+      "day": 1,
+      "title": "Et si tu t’arrêtais ?",
+      "reflection": "Faire une pause n’est pas perdre du temps. On remplit souvent nos journées au point de ne plus entendre ce qui se passe en nous. Aujourd’hui, il ne s’agit pas de réussir à se détendre : simplement de s’arrêter.",
+      "ritual": [
+        "Assieds-toi confortablement.",
+        "Pose les pieds au sol. Pendant cinq minutes, éloigne ton téléphone et observe ta respiration sans chercher à la modifier.",
+        "Si ton esprit part ailleurs, reviens doucement aux sensations de tes pieds."
+      ],
+      "question": "À quel moment de ma journée ai-je le plus besoin d’une pause ?",
+      "action": "Choisis un moment de cinq minutes sans écran.",
+      "quote": "Tu n’as rien à prouver pendant cette pause."
+    },
+    {
+      "day": 2,
+      "title": "Comment tu vas, vraiment ?",
+      "reflection": "On répond souvent « ça va » par automatisme. Pourtant, nos émotions changent et méritent qu’on les écoute. Les reconnaître ne veut pas dire les expliquer ou les corriger.",
+      "ritual": [
+        "Ferme les yeux si tu le souhaites.",
+        "Nomme intérieurement trois mots pour décrire ton état actuel.",
+        "Repère où tu ressens quelque chose dans ton corps.",
+        "Accueille ce qui est là sans jugement."
+      ],
+      "question": "Si je répondais avec sincérité à « comment ça va ? », que dirais-je ?",
+      "action": "Note trois mots sur ton humeur, sans les classer en bons ou mauvais.",
+      "quote": "Tu as le droit de ne pas aller bien tous les jours."
+    },
+    {
+      "day": 3,
+      "title": "Revenir ici et maintenant",
+      "reflection": "Quand la tête part dans tous les sens, les sens peuvent nous ramener au présent. L’ancrage n’est pas une performance spirituelle : c’est une façon simple de retrouver des repères concrets.",
+      "ritual": [
+        "Regarde autour de toi : nomme cinq choses que tu vois, quatre que tu sens au toucher, trois sons, deux odeurs et une saveur ou sensation dans ta bouche.",
+        "Adapte l’exercice à tes possibilités."
+      ],
+      "question": "Qu’est-ce qui m’aide à me sentir présent·e ?",
+      "action": "Marche deux minutes en prêtant attention au contact de tes pieds avec le sol.",
+      "quote": "Le présent n’a pas besoin d’être parfait pour être habité."
+    },
+    {
+      "day": 4,
+      "title": "Juste pour aujourd’hui",
+      "reflection": "Les cinq préceptes associés à Mikao Usui nous invitent notamment à ne pas nous laisser dominer par la colère ou l’inquiétude, à cultiver la gratitude, à agir avec sincérité et à faire preuve de bienveillance. « Juste pour aujourd’hui » rend la pratique plus accessible.",
+      "ritual": [
+        "Lis lentement ces cinq intentions : aujourd’hui, je prends du recul face à la colère ; je remarque mes inquiétudes ; je cultive la gratitude ; j’agis avec sincérité ; je fais preuve de bienveillance.",
+        "Choisis-en une pour aujourd’hui."
+      ],
+      "question": "Quelle intention résonne le plus avec moi aujourd’hui ?",
+      "action": "Écris ton intention sur un papier visible.",
+      "quote": "Un jour à la fois, c’est déjà beaucoup."
+    },
+    {
+      "day": 5,
+      "title": "Et si tu t’inquiétais un peu moins ?",
+      "reflection": "L’inquiétude peut parfois nous pousser à anticiper tous les scénarios. On ne décide pas toujours de ne plus s’inquiéter ; en revanche, on peut distinguer ce qui dépend de nous de ce qui nous échappe.",
+      "ritual": [
+        "Trace deux colonnes : « Je peux agir » et « Je ne contrôle pas ».",
+        "Note une préoccupation puis répartis les éléments.",
+        "Choisis une action minuscule dans la première colonne."
+      ],
+      "question": "Sur quoi est-ce que je dépense de l’énergie sans pouvoir agir ?",
+      "action": "Quand une inquiétude revient, demande-toi : « Quel est mon prochain petit geste possible ? »",
+      "quote": "Un jour à la fois, c’est déjà beaucoup."
+    },
+    {
+      "day": 6,
+      "title": "Tu as le droit de ressentir",
+      "reflection": "Le précepte du Reiki souvent traduit par « Ne te mets pas en colère » n’exige pas de supprimer cette émotion. La colère peut signaler une limite ou un besoin. L’idée est de la reconnaître avant de décider comment agir.",
+      "ritual": [
+        "Souviens-toi d’un petit agacement récent.",
+        "Identifie la situation, la sensation dans ton corps et le besoin derrière cette émotion.",
+        "Respire doucement avant d’imaginer une réponse respectueuse."
+      ],
+      "question": "De quoi ma colère essaie-t-elle parfois de me parler ?",
+      "action": "Avant une réponse impulsive, offre-toi une courte pause si la situation le permet.",
+      "quote": "Ressentir n’est pas la même chose que réagir."
+    },
+    {
+      "day": 7,
+      "title": "Un petit bilan, sans jugement",
+      "reflection": "Une semaine est passée. Peut-être que tu as tout fait, peut-être que tu as oublié deux jours. Les deux sont possibles. Ce challenge n’est pas un examen ; il est là pour t’aider à remarquer ce qui te fait du bien.",
+      "ritual": [
+        "Relis tes notes.",
+        "Choisis une pratique que tu as aimée et une qui était moins facile.",
+        "Reprends la première pendant cinq minutes."
+      ],
+      "question": "Qu’ai-je découvert sur moi cette semaine ?",
+      "action": "Félicite-toi d’avoir essayé, même imparfaitement.",
+      "quote": "Tu n’es pas en retard dans ton propre chemin."
+    },
+    {
+      "day": 8,
+      "title": "La gratitude, même les jours bof",
+      "reflection": "Cultiver la gratitude, ce n’est pas prétendre que tout va bien. C’est aussi remarquer les petites choses qui existent à côté des difficultés : un café chaud, une conversation, un rayon de soleil.",
+      "ritual": [
+        "Écris trois détails précis que tu as appréciés ces dernières 24 heures.",
+        "Si c’est difficile, cherche une seule chose neutre ou agréable.",
+        "Rien à forcer."
+      ],
+      "question": "Qu’est-ce que je tiens parfois pour acquis ?",
+      "action": "Remercie une personne sincèrement, si tu en as envie.",
+      "quote": "Les petits moments comptent aussi."
+    },
+    {
+      "day": 9,
+      "title": "Être gentil, ça commence par soi",
+      "reflection": "La bienveillance est l’un des grands repères des préceptes du Reiki. On pense facilement à être doux avec les autres, mais beaucoup moins avec soi. Aujourd’hui, observe comment tu te parles.",
+      "ritual": [
+        "Repense à une petite erreur récente.",
+        "Écris la phrase sévère que tu t’es dite, puis reformule-la comme si tu parlais à un ami que tu apprécies."
+      ],
+      "question": "Quel ton est-ce que j’utilise quand je me trompe ?",
+      "action": "Remplace une autocritique par une phrase plus juste et plus douce.",
+      "quote": "La douceur n’empêche pas de progresser."
+    },
+    {
+      "day": 10,
+      "title": "Faire les choses avec sincérité",
+      "reflection": "Un précepte du Reiki nous invite à travailler avec honnêteté et application. On peut l’entendre comme une invitation à agir en accord avec ses valeurs, sans chercher à jouer un rôle pour plaire à tout le monde.",
+      "ritual": [
+        "Choisis trois valeurs importantes pour toi.",
+        "Pour chacune, note un comportement très simple qui la représente dans ton quotidien."
+      ],
+      "question": "Dans quel domaine aimerais-je être plus aligné·e avec mes valeurs ?",
+      "action": "Fais aujourd’hui une petite action cohérente avec une valeur choisie.",
+      "quote": "Être sincère avec soi-même est un bon début."
+    },
+    {
+      "day": 11,
+      "title": "Ton énergie est précieuse",
+      "reflection": "Parler de son énergie peut aussi être une façon ordinaire de parler de son temps, de son attention et de sa fatigue. Tu n’as pas à être disponible pour tout et tout le monde.",
+      "ritual": [
+        "Dessine deux cercles : ce qui me ressource et ce qui m’épuise.",
+        "Place trois exemples dans chaque cercle.",
+        "Observe ce que tu pourrais ajuster, même légèrement."
+      ],
+      "question": "À quoi ai-je envie de dire oui ? Et à quoi ai-je besoin de dire non ?",
+      "action": "Protège dix minutes de ton temps pour une activité ressourçante.",
+      "quote": "Mettre une limite, c’est aussi prendre soin de soi."
+    },
+    {
+      "day": 12,
+      "title": "Écouter ce qui se passe en toi",
+      "reflection": "L’intuition n’est pas une réponse magique. Parfois, elle ressemble simplement à la capacité de remarquer nos sensations, nos expériences et nos préférences. On peut l’écouter tout en gardant son esprit critique.",
+      "ritual": [
+        "Pense à une petite décision du quotidien.",
+        "Écris ce que tu sais, ce que tu ressens et ce dont tu as besoin.",
+        "Laisse passer quelques minutes puis relis."
+      ],
+      "question": "Qu’est-ce que j’ai tendance à ignorer quand je vais trop vite ?",
+      "action": "Avant une décision mineure, prends une minute pour vérifier ton ressenti et les faits.",
+      "quote": "S’écouter et réfléchir peuvent aller ensemble."
+    },
+    {
+      "day": 13,
+      "title": "Un petit pas suffit",
+      "reflection": "Le Kaizen est une approche japonaise d’amélioration progressive. Pas besoin de révolutionner ta vie du jour au lendemain : une petite action répétée peut être plus réaliste qu’un grand plan impossible à tenir.",
+      "ritual": [
+        "Choisis une habitude de moins de deux minutes : respirer avant de consulter ton téléphone, boire un verre d’eau au réveil, écrire une phrase le soir.",
+        "Définis quand tu la feras."
+      ],
+      "question": "Quelle petite habitude ai-je réellement envie de garder ?",
+      "action": "Teste ton micro-rituel aujourd’hui, sans chercher la perfection.",
+      "quote": "Petit n’est pas synonyme d’insignifiant."
+    },
+    {
+      "day": 14,
+      "title": "Faire le bilan et continuer à ton rythme",
+      "reflection": "Quatorze jours ne suffisent pas à tout changer, et ce n’est pas le but. Tu as maintenant expérimenté plusieurs façons de revenir à toi. À toi de garder ce qui te correspond et de laisser le reste.",
+      "ritual": [
+        "Relis ton carnet.",
+        "Choisis trois pratiques favorites.",
+        "Compose ton rituel personnel de cinq minutes et note quand tu souhaites le refaire."
+      ],
+      "question": "Qu’ai-je envie d’emporter de ces quatorze jours ?",
+      "action": "Écris une phrase d’engagement réaliste pour les sept prochains jours.",
+      "quote": "Tu peux recommencer autant de fois que nécessaire."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "core-1-1",
+      "title": "Comprendre le Reiki, sans confusion",
+      "durationMinutes": 8,
+      "bodyHtml": "<h2>Ton objectif</h2><p>Distinguer une tradition spirituelle d’une affirmation médicale.</p><h3>Une pratique japonaise de bien-être</h3><p>Le Reiki repose traditionnellement sur une apposition légère des mains, ou leur maintien à distance du corps. Le mot associe <strong>Rei</strong>, compris comme universel ou conscience spirituelle, et <strong>Ki</strong>, traduit par énergie vitale. Le manuel rapproche cette notion du chi, du prana et, dans certaines lectures occidentales, de l’Esprit divin. Ce sont des rapprochements spirituels, pas des équivalences scientifiques.</p><p>Dans ce modèle, la personne qui pratique se considère comme un canal : elle ne fournit pas une énergie personnelle et ne commande pas la guérison. La visualisation classique suit un trajet du sommet de la tête vers les bras et les mains. Tu peux comprendre ce langage comme un support d’attention et de présence.</p><h3>Ce que tu peux annoncer</h3><p>Propose un temps de calme, d’écoute corporelle et de détente. Le manuel attribue au Reiki de nombreux effets sur les douleurs, l’humeur, le sommeil, la tension artérielle, l’immunité, les tissus, les os, la fertilité ou les maladies graves. Ces promesses ne sont pas reprises comme des résultats démontrés. Le Reiki ne diagnostique pas, ne remplace aucun traitement médical ou psychologique et ne permet pas de garantir un soulagement ou une guérison.</p><p>Être malade ne signifie jamais manquer de volonté, de foi ou d’équilibre spirituel. Une absence de résultat n’est pas la faute de la personne.</p><h3>Passer à la pratique</h3><p>Réalise l’exercice proposé ci-dessous. Les exercices et quiz sont des ajouts pédagogiques REIKI PRO.</p>",
+      "quiz": [
+        {
+          "question": "Quelle présentation est juste ?",
+          "options": [
+            "Je garantis une guérison si tu pratiques chaque jour.",
+            "Je propose une expérience de détente, sans diagnostic ni résultat garanti.",
+            "Une faible énergie explique toutes les maladies."
+          ],
+          "correctIndex": 1,
+          "explanation": "Les effets médicaux avancés dans le support ne constituent pas une preuve. Un cadre de bien-être évite une promesse injustifiée."
+        }
+      ],
+      "exercise": {
+        "instructions": "Ton introduction en 30 secondes",
+        "checks": [
+          "Écris une définition avec les mots « tradition » et « bien-être ».",
+          "Ajoute une phrase sur le maintien des soins habituels.",
+          "Lis ton texte à voix haute : une personne pourrait-elle y entendre une promesse de guérison ?"
+        ]
+      },
+      "takeaway": "Présente le Reiki comme une pratique complémentaire de bien-être, avec des limites explicites.",
+      "moduleId": "core-1",
+      "moduleTitle": "Reiki I · Les fondations",
+      "quizPassScore": 1
+    },
+    {
+      "id": "core-1-5",
+      "title": "Te recentrer et pratiquer sur toi",
+      "durationMinutes": 12,
+      "bodyHtml": "<h2>Ton objectif</h2><p>Construire une séquence personnelle confortable et reproductible.</p><h3>Trois supports de recentrage</h3><p>Le manuel propose l’auto-pratique, le port de cristaux et la visualisation d’une lumière entourant le corps. Ces rituels peuvent t’aider à marquer une limite ou te concentrer ; ils ne constituent pas une protection démontrée contre les émotions d’autrui. Les changements de relations, d’alimentation ou de consommation évoqués par le support restent des choix personnels, pas des exigences spirituelles.</p><h3>La séquence d’auto-pratique</h3><p>Après une installation calme, tu peux commencer par les mains sur une zone accessible ou suivre les positions du manuel, environ trois à cinq minutes chacune si c’est confortable : au-dessus des yeux sans pression ; oreilles ; tête et nuque ; devant la gorge sans appuyer ; sternum ; côtes basses ; milieu du ventre ; bas-ventre au niveau des os du bassin ; genoux ; chevilles ; une main au genou et l’autre à la cheville, de chaque côté ; pieds ; arrière des côtes sous les omoplates ; milieu du dos ; bas du dos et sacrum. Le schéma source répète deux positions proches du sacrum.</p><p>Garde les mains au-dessus du corps si le contact te gêne. Ne comprime ni yeux ni gorge. Adapte les zones du dos avec un coussin ou une simple visualisation : une position douloureuse n’apporte aucun mérite. Une séquence intégrale dure longtemps ; pour commencer, choisis trois positions de deux minutes. Termine en bougeant doucement les doigts et en regardant autour de toi.</p><p>La régularité nourrit l’aisance ; elle ne garantit pas une transformation de santé, de l’estime de soi ou une capacité intuitive.</p><h3>Passer à la pratique</h3><p>Réalise l’exercice proposé ci-dessous. Les exercices et quiz sont des ajouts pédagogiques REIKI PRO.</p>",
+      "quiz": [
+        {
+          "question": "Une position dans le dos te fait mal. Que faire ?",
+          "options": [
+            "La maintenir jusqu’à sentir un effet.",
+            "L’adapter ou la supprimer.",
+            "Augmenter la pression."
+          ],
+          "correctIndex": 1,
+          "explanation": "Le confort est un repère concret. Aucune position ne justifie de provoquer ou prolonger une douleur."
+        }
+      ],
+      "exercise": {
+        "instructions": "Une auto-pratique de six minutes",
+        "checks": [
+          "Choisis trois zones accessibles et confortables.",
+          "Consacre deux minutes à chacune en respirant librement.",
+          "Évalue ton confort avant et après sans interprétation médicale."
+        ]
+      },
+      "takeaway": "Une pratique douce et régulière vaut mieux qu’un protocole subi.",
+      "moduleId": "core-1",
+      "moduleTitle": "Reiki I · Les fondations",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-carnet-accueil",
+      "title": "Faire de ton carnet un allié",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Ce carnet accompagne ta pratique personnelle et la réflexion sur ton activité. Il accueille tes intentions, sensations, émotions, idées et apprentissages. Il ne sert ni à prouver une guérison ni à attribuer un résultat au Reiki.</p><p>Tu peux l’utiliser avant, pendant ou après une séance. Date tes notes. Sépare ce que tu observes de ce que tu imagines ou interprètes. Reviens-y chaque semaine pour repérer tes habitudes avec bienveillance.</p><p>Les chakras, symboles et flux d’énergie sont des repères spirituels de cette tradition, pas des mesures du corps ni des outils de diagnostic. Cette pratique de bien-être ne remplace aucun suivi médical ou psychologique. Tu peux ne rien ressentir. Tu peux adapter ou arrêter à tout moment.</p><p>Dans cette démo, garde uniquement des exemples fictifs. Ne saisis aucun nom, contact, récit de trauma, traitement ou donnée de santé concernant une autre personne.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Une note décrit une expérience; elle ne démontre pas une efficacité.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Une note décrit une expérience; elle ne démontre pas une efficacité."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Prépare un carnet personnel hors de la démo.",
+          "Crée quatre rubriques : intention, vécu, apprentissage, prochaine étape.",
+          "Écris un exemple fictif sans information identifiable."
+        ]
+      },
+      "takeaway": "Une note décrit une expérience; elle ne démontre pas une efficacité.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-intention",
+      "title": "Avant, pendant, après : ton fil conducteur",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Avant : quelle est mon intention ? Comment est-ce que je me sens dans mon corps, mes pensées et mes émotions ? Quelle zone appelle une attention douce ? Quels repères ou symboles ai-je appris à utiliser ? Quelle phrase de respect ai-je envie de m’adresser ?</p><p>Pendant : note éventuellement une couleur imaginée, une chaleur, un picotement, une émotion ou une intuition. Écris « je perçois » plutôt que « cela signifie ». Rien à ressentir est aussi une réponse valable.</p><p>Après : comment est-ce que je me sens maintenant ? Qu’est-ce qui a changé ou est resté semblable ? Quelle serait une suite simple ? Tu peux estimer ton niveau d’énergie ressenti de 0 à 10 : c’est ton appréciation du moment.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Décris ton vécu sans chercher une bonne ou une mauvaise réponse.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Décris ton vécu sans chercher une bonne ou une mauvaise réponse."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Écris une intention réaliste : prendre dix minutes pour moi.",
+          "Observe ton état avant puis après une courte pause.",
+          "Sépare une sensation d’une interprétation."
+        ]
+      },
+      "takeaway": "Décris ton vécu sans chercher une bonne ou une mauvaise réponse.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-autoreiki",
+      "title": "Ton déroulé d’auto-pratique",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Installe-toi dans un endroit calme, avec une position confortable. Respire naturellement et porte ton attention sur le moment présent. Relis les cinq principes comme une invitation, sans culpabiliser si une émotion difficile est là.</p><p>Pour aujourd’hui : je prends soin de ma colère; j’accueille mes inquiétudes avec douceur; je cultive la gratitude; j’agis avec honnêteté; je fais preuve de bienveillance. Cette reformulation pédagogique garde l’esprit des principes du support.</p><p>Pose tes mains sur une zone accessible de ton corps, ou garde-les à distance. N’appuie pas sur les yeux ni sur la gorge. Observe sans rechercher une sensation particulière. Termine tranquillement et note ton vécu.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Une pratique simple, confortable et libre vaut mieux qu’un résultat forcé.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Une pratique simple, confortable et libre vaut mieux qu’un résultat forcé."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Choisis une position sans douleur.",
+          "Relis un principe qui te parle aujourd’hui.",
+          "Pratique quelques minutes puis note une sensation ou l’absence de sensation."
+        ]
+      },
+      "takeaway": "Une pratique simple, confortable et libre vaut mieux qu’un résultat forcé.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-gratitude",
+      "title": "Gratitude et ressenti du cœur",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Qu’est-ce qui m’a donné de la gratitude aujourd’hui ? Pour quoi ai-je envie de dire merci maintenant ? Quelle expérience passée m’a appris quelque chose ? Quel petit geste pourrait exprimer cette gratitude ?</p><p>Le support propose aussi d’imaginer ce que diraient des guides spirituels : tu peux garder cette question comme une exploration personnelle si elle correspond à tes convictions, ou la remplacer par « que me dirait une personne bienveillante ? ».</p><p>Explore ensuite : où est-ce que je ressens cette gratitude ? Comment est-ce que je décris mon ressenti au niveau du cœur ? Quelle pensée aidante ai-je envie de nourrir ? Quelle qualité ai-je envie de partager ? La gratitude ne t’oblige pas à minimiser tes difficultés.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "La gratitude peut coexister avec une journée difficile.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "La gratitude peut coexister avec une journée difficile."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Note trois choses concrètes, même très petites.",
+          "Observe où tu les ressens sans chercher de signification cachée.",
+          "Choisis un geste de gratitude réalisable."
+        ]
+      },
+      "takeaway": "La gratitude peut coexister avec une journée difficile.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-presence",
+      "title": "Présence, intuition et nouvelles perspectives",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Aujourd’hui, je choisis de revenir à ce qui est là. Qu’est-ce qui m’a aidé à être présent ? Où se porte mon attention ? Quelle distraction puis-je laisser passer ? Qu’ai-je appris en ralentissant ?</p><p>Le support parle de signes de l’univers, de messages et de conscience élargie. Si tu utilises ce langage, présente-le comme ton expérience spirituelle personnelle. Une coïncidence ou une intuition n’est pas une information certaine sur quelqu’un.</p><p>Demande-toi : quelle idée nouvelle m’est venue ? Quelle autre explication est possible ? Quelle attitude concrète et respectueuse ai-je envie d’essayer ?</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Une intuition reste une hypothèse personnelle.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Une intuition reste une hypothèse personnelle."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Observe une minute les sons et tes appuis.",
+          "Écris une intuition en commençant par « j’ai l’impression que ».",
+          "Ajoute une autre interprétation possible."
+        ]
+      },
+      "takeaway": "Une intuition reste une hypothèse personnelle.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-compassion",
+      "title": "Accueillir tes émotions et les transitions",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Les pages « guérison » et « libération » du support deviennent ici une invitation à prendre soin de toi, sans promesse de guérison. Quelle part de mon vécu demande de la douceur ? Quelle zone de mon corps a besoin de confort ? Quelle émotion puis-je accueillir sans la juger ?</p><p>De quoi ai-je envie de me détacher, si je me sens prêt ? Qu’ai-je appris ? Quelle qualité voudrais-je développer ? Rien ne t’oblige à revivre un souvenir ni à trouver du sens à une souffrance. Si un exercice devient trop intense, arrête et cherche un accompagnement adapté.</p><p>Pour le bilan de semaine : quelles expériences m’ont marqué ? Quelle humeur revient souvent ? Qu’ai-je appris de mes séances ? Que voudrais-je renforcer la semaine prochaine ?</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Tu peux accueillir une émotion sans la forcer à disparaître.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Tu peux accueillir une émotion sans la forcer à disparaître."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Nomme une émotion sans la juger.",
+          "Écris une action de confort disponible maintenant.",
+          "Choisis une intention douce pour la semaine."
+        ]
+      },
+      "takeaway": "Tu peux accueillir une émotion sans la forcer à disparaître.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-affirmations",
+      "title": "Affirmations et espace d’inspiration",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Les affirmations originales évoquent lumière, harmonie, énergie vitale et guérison intérieure. Utilise-les comme images spirituelles si elles te conviennent, en retirant toute obligation d’aller bien. Par exemple : « Je peux m’accorder une pause », « Je mérite du respect », « Je peux demander du soutien », « Je fais une place à ce que je ressens ».</p><p>Un espace libre peut recevoir tes idées, citations, dessins, inspirations ou messages ressentis. Ce que tu qualifies de canalisation reste une croyance personnelle. Ne présente pas tes notes comme des vérités imposées à une autre personne.</p><p>Les symboles du carnet : Cho Ku Rei (puissance/protection), Sei He Ki (harmonie mentale et émotionnelle), Hon Sha Ze Sho Nen (distance/connexion), Dai Ko Myo (maîtrise/éveil). Ces associations sont traditionnelles. La page est un aide-mémoire, pas une initiation; utilise les symboles seulement dans le cadre de ce que tu as appris.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Choisis des mots qui te soutiennent sans te promettre une guérison.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Choisis des mots qui te soutiennent sans te promettre une guérison."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Reformule une affirmation dans tes propres mots.",
+          "Consacre une page aux inspirations, sans jugement.",
+          "Si tu as reçu l’enseignement correspondant, dessine un symbole comme aide-mémoire."
+        ]
+      },
+      "takeaway": "Choisis des mots qui te soutiennent sans te promettre une guérison.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-suivi",
+      "title": "Suivre une séance et une semaine",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Pour une séance personnelle, note : date, heure, lieu, intention, état initial, zones choisies, ressenti pendant, ressenti après, niveau d’énergie ressenti de 0 à 10 et prochaine petite étape.</p><p>Pour une séance fictive avec un client, distingue : demande exprimée, préférences, techniques et symboles utilisés, vécu rapporté par la personne, tes observations formulées avec prudence, conseils de confort, éventuelle suite convenue. Ne conclus pas à un « blocage » à partir d’une couleur ou d’une sensation.</p><p>Pour les sept jours de la semaine : énergie ressentie, émotion dominante, thème symbolique éventuellement choisi, observations. Pour le bilan : patience face à la colère; rapport à l’inquiétude; moments de gratitude; honnêteté dans tes actions; gestes de compassion. Une comparaison dans le temps décrit un vécu, pas une preuve causale.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Le suivi aide à écouter et à ajuster; il ne sert pas à créer une dépendance.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Le suivi aide à écouter et à ajuster; il ne sert pas à créer une dépendance."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Crée une ligne fictive avec intention, vécu et suite librement choisie.",
+          "Prépare sept cases de suivi personnel.",
+          "Relis les cinq principes pour formuler un bilan sans jugement."
+        ]
+      },
+      "takeaway": "Le suivi aide à écouter et à ajuster; il ne sert pas à créer une dépendance.",
+      "moduleId": "practice-carnet",
+      "moduleTitle": "Ton carnet de pratique",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-positions16",
+      "title": "16 positions d’auto-pratique : adapter plutôt que forcer",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Le support suggère trois à cinq minutes par position, soit une pratique longue si tu les fais toutes. Tu peux choisir quelques positions et pratiquer moins longtemps. Aucun ordre n’est obligatoire. Installe-toi avec des appuis et abandonne toute posture douloureuse. Ces consignes concernent l’auto-pratique; elles n’autorisent pas les mêmes contacts sur quelqu’un d’autre.</p><ol><li>Au-dessus des yeux, sans pression.</li><li>Au niveau des oreilles, sans pression.</li><li>Au sommet de la tête ou vers la nuque selon l’accessibilité.</li><li>À distance de la gorge.</li><li>Au niveau du sternum, uniquement sur toi et si confortable.</li><li>Sur les côtes basses, sous la poitrine, sans gêne respiratoire.</li><li>Au milieu de l’abdomen, sans pression.</li><li>Sur les os du bassin / bas-ventre, uniquement en auto-pratique et si confortable.</li><li>À l’avant des deux genoux.</li><li>À l’avant des chevilles.</li><li>Un genou et une cheville ensemble, puis l’autre jambe.</li><li>Sur les pieds, ou à distance si plus confortable.</li><li>Vers les côtes du dos sous les omoplates, sans contorsion.</li><li>Vers le milieu du dos si accessible.</li><li>Vers le bas du dos et le sacrum si accessible.</li><li>La source répète bas du dos / sacrum : reprends la position ou termine si tu préfères.</li></ol><p>Les illustrations originales citent Diane Stein, Essential Reiki Teaching Manual (2007). Elles ne sont pas reproduites dans cette leçon. La dernière position est répétée dans le texte extrait : elle n’est pas présentée comme une technique nouvelle.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Le confort passe avant le nombre et la durée des positions.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Le confort passe avant le nombre et la durée des positions."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Choisis trois positions facilement accessibles.",
+          "Garde une respiration naturelle et les mains légères.",
+          "Arrête ou remplace une position dès qu’elle gêne."
+        ]
+      },
+      "takeaway": "Le confort passe avant le nombre et la durée des positions.",
+      "moduleId": "practice-journal21",
+      "moduleTitle": "Le journal de 21 jours",
+      "quizPassScore": 1
+    },
+    {
+      "id": "practice-suivi21",
+      "title": "Ton suivi quotidien et le bilan du jour 22",
+      "durationMinutes": 8,
+      "bodyHtml": "<p>Pour chacun des jours 1 à 21, utilise les mêmes quatre questions : « Aujourd’hui, je me suis senti… », « Pendant la pratique, j’ai remarqué… », « Aujourd’hui, je suis reconnaissant pour… », « Ma pratique a duré… ». Un jour manqué n’annule pas ton parcours.</p><p>Tu peux cocher un calendrier personnel de 21 jours, sans en faire une obligation. Le journal reprend les cinq principes : accueillir l’inquiétude, prendre soin de la colère, cultiver la gratitude, agir honnêtement, faire preuve de bienveillance envers le vivant.</p><p>Au jour 22, relis tes notes. Te sens-tu différent du premier jour ? Qu’as-tu appris sur tes préférences ? As-tu gagné en aisance ? Quelles difficultés restent présentes ? Le support parle de « guérison » : ici, observe uniquement ton vécu et ta confiance, sans conclure que la pratique a traité un problème de santé.</p>",
+      "quiz": [
+        {
+          "question": "Quel repère guide cette pratique ?",
+          "options": [
+            "Une régularité bienveillante laisse aussi la place aux pauses.",
+            "Il faut obtenir une sensation précise.",
+            "Une intuition suffit pour poser un diagnostic."
+          ],
+          "correctIndex": 0,
+          "explanation": "Une régularité bienveillante laisse aussi la place aux pauses."
+        }
+      ],
+      "exercise": {
+        "instructions": "À toi de pratiquer",
+        "checks": [
+          "Prépare 21 cases dans un carnet privé.",
+          "Utilise les quatre questions identiques chaque jour.",
+          "Au jour 22, rédige un bilan équilibré et une suite facultative."
+        ]
+      },
+      "takeaway": "Une régularité bienveillante laisse aussi la place aux pauses.",
+      "moduleId": "practice-journal21",
+      "moduleTitle": "Le journal de 21 jours",
+      "quizPassScore": 1
+    }
+  ],
+  "guide": {
+    "status": "available",
+    "title": "Reconnecte-toi à toi-même avec le Reiki",
+    "url": "/lets-reiki-it/guide-postures-auto-pratique-catia.pdf",
+    "pages": 11,
+    "sizeBytes": 16767387,
+    "prerequisite": "Pratiques réservées aux personnes ayant reçu l’initiation et l’enseignement du degré indiqué sur chaque fiche (1er, 2e ou 3e degré). Les notions d’énergie, de chakras et de purification relèvent du cadre spirituel du document. Le guide ne remplace aucun accompagnement médical ou psychologique."
+  }
+}

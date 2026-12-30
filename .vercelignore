@@ -1,0 +1,9 @@
+check.py
+
+node_modules
+.env*
+
+public
+.git
+.github
+README.md

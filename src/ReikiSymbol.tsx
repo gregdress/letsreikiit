@@ -1,0 +1,2 @@
+/** Geometry avoids the green emoji substitution used by iOS for U+2733. */
+export default function ReikiSymbol(){return <svg data-reiki-symbol="true" aria-hidden="true" focusable="false" viewBox="0 0 100 100" width="1em" height="1em" fill="none" style={{display:'inline-block',verticalAlign:'-.12em',flexShrink:0,color:'#BD715A'}}><g stroke="currentColor" strokeWidth="9" strokeLinecap="butt"><path d="M50 6v88M6 50h88M19 19l62 62M19 81l62-62"/></g></svg>}

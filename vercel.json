@@ -1,0 +1,336 @@
+{
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/espace/:path*",
+      "destination": "/membre"
+    }
+  ],
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "regions": [
+    "cdg1"
+  ],
+  "redirects": [
+    {
+      "source": "/espace",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.letsreikiit.com"
+        }
+      ],
+      "destination": "https://letsreikiit.com/espace",
+      "permanent": false
+    },
+    {
+      "source": "/espace/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.letsreikiit.com"
+        }
+      ],
+      "destination": "https://letsreikiit.com/espace/:path+",
+      "permanent": false
+    },
+    {
+      "source": "/sites/lets-reiki-it",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/sites/lets-reiki-it/:path+",
+      "destination": "/:path+",
+      "permanent": false
+    },
+    {
+      "source": "/journal",
+      "destination": "/blog",
+      "permanent": false
+    },
+    {
+      "source": "/paiement/45",
+      "destination": "/tarifs",
+      "permanent": false
+    },
+    {
+      "source": "/newsletter",
+      "destination": "/#restons-en-lien",
+      "permanent": false
+    },
+    {
+      "source": "/guide",
+      "destination": "/#restons-en-lien",
+      "permanent": false
+    },
+    {
+      "source": "/blog/comprendre-reiki",
+      "destination": "/blog/reiki-cest-quoi",
+      "permanent": false
+    },
+    {
+      "source": "/blog/origines-reiki-usui",
+      "destination": "/blog/origines-histoire-reiki-japon",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-et-science",
+      "destination": "/blog/reiki-science-etudes-preuves",
+      "permanent": false
+    },
+    {
+      "source": "/blog/premiere-seance-reiki",
+      "destination": "/blog/comment-se-deroule-seance-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/preparer-reiki-domicile",
+      "destination": "/blog/comment-se-deroule-seance-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/consentement-seance-reiki",
+      "destination": "/blog/comment-se-deroule-seance-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/sensations-seance-reiki",
+      "destination": "/blog/comment-se-deroule-seance-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-ne-rien-ressentir",
+      "destination": "/blog/faut-il-croire-au-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-quand-on-est-sceptique",
+      "destination": "/blog/faut-il-croire-au-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-massage-meditation",
+      "destination": "/blog/reiki-magnetisme-massage-differences",
+      "permanent": false
+    },
+    {
+      "source": "/blog/cinq-principes-reiki",
+      "destination": "/blog/5-principes-du-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-colere-au-quotidien",
+      "destination": "/blog/5-principes-du-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-inquietude-quotidien",
+      "destination": "/blog/5-principes-du-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/gratitude-sans-injonction",
+      "destination": "/blog/5-principes-du-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/initiation-reiki-apprendre",
+      "destination": "/blog/4-niveaux-reiki-initiation-maitrise",
+      "permanent": false
+    },
+    {
+      "source": "/blog/autopratique-reiki-inities",
+      "destination": "/blog/4-niveaux-reiki-initiation-maitrise",
+      "permanent": false
+    },
+    {
+      "source": "/blog/journal-pratique-reiki",
+      "destination": "/blog/habitudes-croyances-connaissance-de-soi",
+      "permanent": false
+    },
+    {
+      "source": "/blog/pratique-reguliere-sans-pression",
+      "destination": "/blog/juste-pour-aujourdhui-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/choisir-praticien-reiki",
+      "destination": "/blog/comment-choisir-un-praticien-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-a-distance-limites",
+      "destination": "/blog/reiki-cest-quoi",
+      "permanent": false
+    },
+    {
+      "source": "/blog/le-reiki-c-est-quoi-exactement",
+      "destination": "/blog/reiki-cest-quoi",
+      "permanent": false
+    },
+    {
+      "source": "/blog/d-ou-vient-le-reiki-petit-voyage-au-japon",
+      "destination": "/blog/origines-histoire-reiki-japon",
+      "permanent": false
+    },
+    {
+      "source": "/blog/mikao-usui-l-homme-derriere-le-reiki",
+      "destination": "/blog/mikao-usui-fondateur-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/les-5-principes-du-reiki-une-philosophie-pour-la-vraie-vie",
+      "destination": "/blog/5-principes-du-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/juste-pour-aujourd-hui-pourquoi-ces-trois-mots-changent-notre-regard",
+      "destination": "/blog/juste-pour-aujourdhui-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-et-energie-de-quoi-parle-t-on-vraiment",
+      "destination": "/blog/reiki-energie-rei-ki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/le-lien-entre-le-corps-les-emotions-et-notre-bien-etre",
+      "destination": "/blog/lien-corps-emotions-bien-etre",
+      "permanent": false
+    },
+    {
+      "source": "/blog/les-7-chakras-expliques-sans-prise-de-tete",
+      "destination": "/blog/7-chakras-couleurs-significations",
+      "permanent": false
+    },
+    {
+      "source": "/blog/nos-habitudes-et-nos-croyances-apprendre-a-mieux-se-connaitre",
+      "destination": "/blog/habitudes-croyances-connaissance-de-soi",
+      "permanent": false
+    },
+    {
+      "source": "/blog/comment-se-deroule-une-seance-de-reiki",
+      "destination": "/blog/comment-se-deroule-seance-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/les-4-niveaux-du-reiki-de-la-decouverte-a-l-enseignement",
+      "destination": "/blog/4-niveaux-reiki-initiation-maitrise",
+      "permanent": false
+    },
+    {
+      "source": "/blog/faut-il-croire-au-reiki-pour-essayer",
+      "destination": "/blog/faut-il-croire-au-reiki",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-et-stress-pourquoi-avons-nous-tant-de-mal-a-ralentir",
+      "destination": "/blog/reiki-stress-ralentir",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-magnetisme-et-massage-quelles-differences",
+      "destination": "/blog/reiki-magnetisme-massage-differences",
+      "permanent": false
+    },
+    {
+      "source": "/blog/le-reiki-est-il-une-pratique-spirituelle",
+      "destination": "/blog/reiki-spiritualite-religion",
+      "permanent": false
+    },
+    {
+      "source": "/blog/reiki-et-science-que-sait-on-reellement",
+      "destination": "/blog/reiki-science-etudes-preuves",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/membre",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/espace/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/sites/lets-reiki-it/espace/:path*",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/membre.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    },
+    {
+      "source": "/membre.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        }
+      ]
+    }
+  ],
+  "cleanUrls": true
+}

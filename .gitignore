@@ -1,0 +1,8 @@
+.vercel
+
+node_modules
+.env*
+public/
+.DS_Store
+check.py
+domaine.txt
