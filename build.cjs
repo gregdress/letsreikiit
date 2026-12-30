@@ -53,15 +53,54 @@ const routes = [
 ];
 const escape = (t) =>
   t.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
+const origin = "https://letsreikiit.com";
+const publicTitles = new Map([
+  ["", "Let’s Reiki It — Le Reiki autrement"],
+  ["reiki", "Découvrir le Reiki | Let’s Reiki It"],
+  ["seances", "Les séances de Reiki | Let’s Reiki It"],
+  ["catia", "Faire connaissance avec Cátia | Let’s Reiki It"],
+  ["ressources", "Ressources pour explorer le Reiki | Let’s Reiki It"],
+  ["contact", "Contacter Cátia | Let’s Reiki It"],
+  ["tarifs", "Tarifs des séances de Reiki | Let’s Reiki It"],
+  ["blog", "Le blog Reiki de Cátia | Let’s Reiki It"],
+]);
+const urls = new Set();
 for (const route of routes) {
   const file = path.join(output, (route || "index") + ".html");
   const article = articles.find((a) => "blog/" + a.slug === route);
-  const title = article?.metaTitle || "Let’s Reiki It — Reiki autrement";
+  const published = article
+    ? article.editorialStatus === "complete-source"
+    : publicTitles.has(route);
+  const canonical = origin + "/" + route;
+  if (published) {
+    if (article && !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(article.slug))
+      throw new Error("Slug invalide : " + article.slug);
+    if (urls.has(canonical)) throw new Error("URL en double : " + canonical);
+    urls.add(canonical);
+  }
+  const seo = published && process.env.VERCEL_ENV === "production"
+    ? `<link rel="canonical" href="${canonical}"><meta name="robots" content="index,follow">`
+    : '<meta name="robots" content="noindex,nofollow">';
+  const title = article?.metaTitle || publicTitles.get(route) || "Let’s Reiki It — Reiki autrement";
   fs.mkdirSync(path.dirname(file), { recursive: true });
   const content = renderToString(page(route));
   fs.writeFileSync(
     file,
-    `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>${escape(title)}</title>${article ? '<meta name="description" content="' + escape(article.description) + '">' : ""}<link rel="stylesheet" href="/site.css"><script defer src="/site.js"></script></head><body><div id="app" data-route="${route}">${content}</div></body></html>`,
+    `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">${seo}<title>${escape(title)}</title>${article ? '<meta name="description" content="' + escape(article.description) + '">' : ""}<link rel="stylesheet" href="/site.css"><script defer src="/site.js"></script></head><body><div id="app" data-route="${route}">${content}</div></body></html>`,
   );
 }
+fs.writeFileSync(
+  path.join(output, "sitemap.xml"),
+  [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...Array.from(urls, (url) => `  <url><loc>${url}</loc></url>`),
+    "</urlset>",
+    "",
+  ].join("\n"),
+);
+fs.writeFileSync(
+  path.join(output, "robots.txt"),
+  `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`,
+);
 console.log(routes.length, "pages dont", articles.length, "articles");
