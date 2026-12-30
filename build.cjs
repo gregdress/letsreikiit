@@ -69,7 +69,7 @@ for (const route of routes) {
   const file = path.join(output, (route || "index") + ".html");
   const article = articles.find((a) => "blog/" + a.slug === route);
   const published = article
-    ? article.editorialStatus === "complete-source"
+    ? ["complete-source", "original-agent"].includes(article.editorialStatus)
     : publicTitles.has(route);
   const canonical = origin + "/" + route;
   if (published) {
