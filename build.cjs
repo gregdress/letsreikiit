@@ -55,7 +55,7 @@ const escape = (t) =>
   t.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll('"', "&quot;");
 const origin = "https://letsreikiit.com";
 const publicTitles = new Map([
-  ["", "Let’s Reiki It — Le Reiki autrement"],
+  ["", "Let’s Reiki It — Le Reiki en toute simplicité"],
   ["reiki", "Découvrir le Reiki | Let’s Reiki It"],
   ["seances", "Les séances de Reiki | Let’s Reiki It"],
   ["catia", "Faire connaissance avec Cátia | Let’s Reiki It"],
